@@ -31,8 +31,7 @@ export const metadata: Metadata = {
     default: "Wilson De Torres — AI Engineer",
     template: "%s · Wilson De Torres",
   },
-  description:
-    "AI engineer at Thinking Machines. Enterprise AI systems in production.",
+  description: `${site.role} at ${site.org}. Enterprise AI systems in production.`,
   alternates: { canonical: "/" },
   openGraph: {
     ...openGraph,

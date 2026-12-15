@@ -13,6 +13,7 @@ export type Featured = {
   frame: { src: string | null; tone: Tone; subtitle?: string }; // the frame's caption is client, industry and year
 };
 
+export const featuredEmployer = "Thinking Machines";
 export const featured: Featured[] = [
   {
     index: "01",

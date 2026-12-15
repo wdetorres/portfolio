@@ -4,6 +4,7 @@ export type Role = { title: string; type?: string; start: string; end: string; b
 export type Employer = {
   slug: string;
   name: string;
+  href: string;
   short: string; // wordmark text when there is no logo file
   logo?: string; // PNG under /public; falls back to the wordmark when the file is missing
   logoTreat?: "white" | "invert"; // white: every opaque pixel to white; invert: solid multi-tone mark to light line-art
@@ -19,6 +20,7 @@ export const employers: Employer[] = [
   {
     slug: "casper-studios",
     name: "Casper Studios",
+    href: "https://casperstudios.com/",
     short: "Casper Studios",
     logo: "/logos/casper-studios.png",
     logoTreat: "invert",
@@ -42,6 +44,7 @@ export const employers: Employer[] = [
   {
     slug: "thinking-machines",
     name: "Thinking Machines Data Science",
+    href: "https://thinkingmachin.es/",
     short: "Thinking Machines",
     logo: "/logos/thinking-machines.png",
     location: "Taguig City, PH",
@@ -82,6 +85,7 @@ export const employers: Employer[] = [
   {
     slug: "fit-senpai",
     name: "Fit Senpai",
+    href: "https://www.fitsenpai.com/",
     short: "Fit Senpai",
     logo: "/logos/fit-senpai.png",
     logoTreat: "white",
@@ -99,6 +103,7 @@ export const employers: Employer[] = [
   {
     slug: "dlrc",
     name: "Diliman Learning Resource Center",
+    href: "https://ovcsa.upd.edu.ph/student-services/dlrc/",
     short: "DLRC",
     logo: "/logos/dlrc.png",
     logoTreat: "white",
@@ -116,6 +121,7 @@ export const employers: Employer[] = [
   {
     slug: "dost-asti",
     name: "DOST Advanced Science and Technology Institute",
+    href: "https://asti.dost.gov.ph/",
     short: "DOST-ASTI",
     logo: "/logos/dost-asti.png",
     logoTreat: "invert",

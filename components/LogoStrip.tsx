@@ -28,13 +28,15 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
           const width = file && fs.existsSync(file) ? widthAt(file, h) : 0;
           return (
             <li key={e.slug} className="opacity-80 transition-opacity hover:opacity-100">
-              {width ? (
-                <Image src={e.logo!} alt={e.name} width={width} height={h} className={e.logoTreat ? TREAT[e.logoTreat] : ""} />
-              ) : (
-                <span className="mono text-[12px] tracking-[.14em] text-[var(--ink)]" title={e.name}>
-                  {e.short}
-                </span>
-              )}
+              <a href={e.href} className="block no-underline">
+                {width ? (
+                  <Image src={e.logo!} alt={e.name} width={width} height={h} className={e.logoTreat ? TREAT[e.logoTreat] : ""} />
+                ) : (
+                  <span className="mono text-[12px] tracking-[.14em] text-[var(--ink)]" title={e.name}>
+                    {e.short}
+                  </span>
+                )}
+              </a>
             </li>
           );
         })}

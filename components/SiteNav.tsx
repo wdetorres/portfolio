@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/content/site";
@@ -59,8 +60,8 @@ export function SiteNav({ current }: { current?: "experience" }) {
       onFocus={() => setHidden(false)}
     >
       <div className="col flex h-12 items-center justify-between text-[13px]">
-        <Link href="/" className="inline-flex items-baseline gap-3 no-underline">
-          <span className="mono text-[12px] font-medium tracking-[.18em] text-[var(--ink)]">{site.mark}</span>
+        <Link href="/" aria-label={`${site.name} home`} className="inline-flex h-12 items-center gap-3 no-underline">
+          <Image src="/wilson-mark.svg" alt="" width={32} height={18} />
           <span className="max-sm:hidden">{site.name}</span>
         </Link>
         <ul className="flex gap-6 whitespace-nowrap text-[var(--mute)] max-sm:gap-4">

@@ -1,6 +1,5 @@
 export const site = {
   name: "Wilson De Torres",
-  mark: "WDT",
   role: "AI Engineer",
   org: "Casper Studios",
   email: "detorres.wilson21@gmail.com",

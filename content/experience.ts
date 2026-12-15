@@ -7,6 +7,7 @@ export type Employer = {
   href: string;
   short: string; // wordmark text when there is no logo file
   logo?: string; // PNG under /public; falls back to the wordmark when the file is missing
+  logoMaxHeight?: number;
   logoTreat?: "white" | "invert"; // white: every opaque pixel to white; invert: solid multi-tone mark to light line-art
   location?: string;
   acquisition?: { name: string; logo: string; href: string; transition: string };
@@ -23,6 +24,7 @@ export const employers: Employer[] = [
     href: "https://casperstudios.com/",
     short: "Casper Studios",
     logo: "/logos/casper-studios.png",
+    logoMaxHeight: 20,
     logoTreat: "invert",
     acquisition: {
       name: "Ode with Anthropic",

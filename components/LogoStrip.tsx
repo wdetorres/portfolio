@@ -25,12 +25,13 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
       <ul className={`mt-4 flex flex-wrap items-center gap-x-8 gap-y-3 ${center ? "justify-center" : ""}`}>
         {employers.map((e) => {
           const file = e.logo ? path.join(process.cwd(), "public", e.logo) : null;
-          const width = file && fs.existsSync(file) ? widthAt(file, h) : 0;
+          const height = Math.min(h, e.logoMaxHeight ?? h);
+          const width = file && fs.existsSync(file) ? widthAt(file, height) : 0;
           return (
             <li key={e.slug} className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <a href={e.href} className="block no-underline opacity-80 transition-opacity hover:opacity-100">
                 {width ? (
-                  <Image src={e.logo!} alt={e.name} width={width} height={h} className={e.logoTreat ? TREAT[e.logoTreat] : ""} />
+                  <Image src={e.logo!} alt={e.name} width={width} height={height} className={e.logoTreat ? TREAT[e.logoTreat] : ""} />
                 ) : (
                   <span className="mono text-[12px] tracking-[.14em] text-[var(--ink)]" title={e.name}>
                     {e.short}

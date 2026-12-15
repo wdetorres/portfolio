@@ -29,6 +29,11 @@ export const site = {
   sideProjectsLabel: "Side projects",
   sideProjects: [
     {
+      title: "Brain Companion",
+      line: "Save a decision in Claude and recall it in Codex. Both share a second brain built on Markdown notes you can open in Obsidian.",
+      href: "https://brain.wilsondetorres.com/",
+    },
+    {
       title: "Resume Roaster PH",
       line: "Paste your resume. It gets roasted with zero mercy. For Filipinos, by Filipinos.",
       href: "https://resume-roaster-ph.vercel.app",

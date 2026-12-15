@@ -61,7 +61,7 @@ export function SiteNav({ current }: { current?: "experience" }) {
     >
       <div className="col flex h-12 items-center justify-between text-[13px]">
         <Link href="/" aria-label={`${site.name} home`} className="inline-flex h-12 items-center gap-3 no-underline">
-          <Image src="/wilson-mark.svg" alt="" width={32} height={18} />
+          <Image src="/wilson-mark.svg" alt="" width={26} height={26} />
           <span className="max-sm:hidden">{site.name}</span>
         </Link>
         <ul className="flex gap-6 whitespace-nowrap text-[var(--mute)] max-sm:gap-4">

@@ -9,7 +9,7 @@ import { afterHours } from "@/content/after-hours";
 import { education } from "@/content/experience";
 import { site } from "@/content/site";
 import { stackLine } from "@/content/stack";
-import { featured, restOfWork } from "@/content/work";
+import { featured, featuredEmployer, restOfWork } from "@/content/work";
 
 const years = [...new Set(featured.map((w) => w.year))].join(" · ");
 const youtube = site.links.find((l) => l.label === "YouTube")!.href;
@@ -59,7 +59,7 @@ export default function Page() {
           </div>
         </Scene>
 
-        <Scene id="work" title="Work" right={`${site.org} · ${years}`}>
+        <Scene id="work" title="Work" right={`${featuredEmployer} · ${years}`}>
           <div className="mt-14 space-y-28">
             {featured.map((w, i) => (
               <WorkSheet key={w.index} w={w} i={i} />

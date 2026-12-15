@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Fragment } from "react";
 import { Scene } from "@/components/Scene";
 import { SiteNav } from "@/components/SiteNav";
@@ -8,7 +9,7 @@ import { openGraph } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Experience",
-  description: "Roles at Thinking Machines, Fit Senpai, DLRC, and DOST-ASTI, newest first.",
+  description: "AI engineering at Casper Studios and Thinking Machines, plus earlier roles at Fit Senpai, DLRC, and DOST-ASTI.",
   alternates: { canonical: "/experience" },
   openGraph: { ...openGraph, url: "/experience" },
 };
@@ -39,12 +40,21 @@ export default function ExperiencePage() {
                 <p className="mono mt-2">{to === from ? from : `${from} – ${to}`}</p>
                 <div>
                   <h2 className="serif m-0 text-[28px] leading-tight">{e.name}</h2>
-                  <p className="mono mt-1.5">{e.location}</p>
+                  {e.location && <p className="mono mt-1.5">{e.location}</p>}
+                  {e.acquisition && (
+                    <div className="mt-3">
+                      <a href={e.acquisition.href} className="inline-flex items-center gap-2.5 no-underline">
+                        <span className="mono">Acquired by</span>
+                        <Image src={e.acquisition.logo} alt={e.acquisition.name} width={121} height={25} />
+                      </a>
+                      <p className="mt-2 text-sm text-[var(--mute)]">{e.acquisition.transition}</p>
+                    </div>
+                  )}
                   {e.roles.map((r) => (
                     <div key={r.title + r.start} className="mt-7">
                       <h3 className="m-0 text-[15px] font-medium">{r.title}</h3>
                       <p className="mono mt-1">
-                        {r.type} · {r.start} – {r.end}
+                        {r.type && `${r.type} · `}{r.start} – {r.end}
                       </p>
                       {r.bullets.map((b) => (
                         <p key={b.text} className="mt-3 max-w-[62ch] text-[15.5px] leading-[1.6] text-[var(--ink-2)]">

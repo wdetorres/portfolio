@@ -27,8 +27,8 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
           const file = e.logo ? path.join(process.cwd(), "public", e.logo) : null;
           const width = file && fs.existsSync(file) ? widthAt(file, h) : 0;
           return (
-            <li key={e.slug} className="opacity-80 transition-opacity hover:opacity-100">
-              <a href={e.href} className="block no-underline">
+            <li key={e.slug} className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <a href={e.href} className="block no-underline opacity-80 transition-opacity hover:opacity-100">
                 {width ? (
                   <Image src={e.logo!} alt={e.name} width={width} height={h} className={e.logoTreat ? TREAT[e.logoTreat] : ""} />
                 ) : (
@@ -37,6 +37,12 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
                   </span>
                 )}
               </a>
+              {e.acquisition && (
+                <a href={e.acquisition.href} className="flex flex-col items-start gap-0.5 no-underline opacity-80 transition-opacity hover:opacity-100">
+                  <span className="mono text-[10px] leading-none">Acquired by</span>
+                  <Image src={e.acquisition.logo} alt={e.acquisition.name} width={97} height={20} />
+                </a>
+              )}
             </li>
           );
         })}

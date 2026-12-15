@@ -38,8 +38,7 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
                 )}
               </a>
               {e.acquisition && (
-                <a href={e.acquisition.href} className="flex flex-col items-start gap-0.5 no-underline opacity-80 transition-opacity hover:opacity-100">
-                  <span className="mono text-[10px] leading-none">Acquired by</span>
+                <a href={e.acquisition.href} className="block no-underline opacity-80 transition-opacity hover:opacity-100">
                   <Image src={e.acquisition.logo} alt={e.acquisition.name} width={97} height={20} />
                 </a>
               )}

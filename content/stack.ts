@@ -1,5 +1,5 @@
 // The stack, set as credits like the Say hi block: a mono label, the names, and under them the shipped system they came from. That last line is the receipt; a row without one does not go on the site.
-// Names started from the resume's Technical Skills block. On 2026-09-06 Wilson confirmed the rest by his word, from a list of what a standard AI engineer set carries; what he did not confirm stayed off. No logos, no chips, no proficiency numbers.
+// Names started from the resume's Technical Skills block. On 2026-09-06 Wilson confirmed the rest by his word, from a list of what a standard AI engineer set carries; what he did not confirm stayed off. On 2026-12-22 he added the Claude work he does at Casper. No logos, no chips, no proficiency numbers.
 export type StackRow = { label: string; names: string[]; receipt: string };
 
 export const stack: StackRow[] = [
@@ -14,6 +14,11 @@ export const stack: StackRow[] = [
     receipt: "Mr. Bot · Training simulator",
   },
   {
+    label: "Claude",
+    names: ["MCP servers", "skills", "plugins", "artifacts", "Managed Agents"],
+    receipt: "Casper Studios · Brain Companion",
+  },
+  {
     label: "Evals & safety",
     names: ["DeepEval", "Langfuse", "Foundry tracing", "Azure AI Content Safety", "prompt-injection defenses", "PII redaction"],
     receipt: "Model evaluation · Enterprise planning assistant",
@@ -25,7 +30,7 @@ export const stack: StackRow[] = [
   },
   {
     label: "Voice",
-    names: ["Whisper", "OpenAI Realtime API", "Azure Speech"],
+    names: ["Whisper", "OpenAI Realtime API", "Azure Speech", "ElevenLabs"],
     receipt: "Voice agents",
   },
   {
@@ -35,7 +40,7 @@ export const stack: StackRow[] = [
   },
   {
     label: "Coding agents",
-    names: ["Claude Code", "OpenAI Codex", "Cursor", "MCP servers", "harness engineering"],
+    names: ["Claude Code", "OpenAI Codex", "Cursor", "harness engineering"],
     receipt: "AI SDLC framework",
   },
   {
@@ -55,15 +60,15 @@ export const stack: StackRow[] = [
   },
   {
     label: "Cloud",
-    names: ["Azure", "AWS", "AKS", "Blob Storage", "Entra ID", "Key Vault", "Vercel"],
-    receipt: "Enterprise planning assistant · Side projects",
+    names: ["Azure", "AWS", "AKS", "Blob Storage", "Entra ID", "Key Vault", "Vercel", "Cloudflare Workers"],
+    receipt: "Enterprise planning assistant · Casper Studios · Side projects",
   },
   {
     label: "Ops",
-    names: ["Terraform", "Docker", "Azure DevOps Pipelines", "Application Insights", "Azure Log Analytics", "KQL"],
-    receipt: "Enterprise planning assistant",
+    names: ["Terraform", "Docker", "Azure DevOps Pipelines", "Application Insights", "Azure Log Analytics", "KQL", "Logfire"],
+    receipt: "Enterprise planning assistant · Casper Studios",
   },
 ];
 
 // The index carries one line of the names people scan for and links here for the rest. Wilson's pick to edit; order is models, agents, languages, frameworks, data, infra, AI-native.
-export const stackLine = ["Azure OpenAI", "Claude", "Gemini", "LangGraph", "Python", "TypeScript", "Next.js", "FastAPI", "Azure Databricks", "Terraform", "Claude Code"];
+export const stackLine = ["Azure OpenAI", "Claude", "Gemini", "LangGraph", "Python", "TypeScript", "Next.js", "FastAPI", "Azure Databricks", "Terraform", "Claude Code", "MCP servers"];

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Fragment } from "react";
 import { Scene } from "@/components/Scene";
 import { SiteNav } from "@/components/SiteNav";
-import { education, employers } from "@/content/experience";
+import { certifications, education, employers } from "@/content/experience";
 import { stack } from "@/content/stack";
 import { openGraph } from "@/lib/og";
 
@@ -41,14 +41,20 @@ export default function ExperiencePage() {
                 <div>
                   <h2 className="serif m-0 text-[28px] leading-tight">{e.name}</h2>
                   {e.location && <p className="mono mt-1.5">{e.location}</p>}
-                  {e.acquisition && (
-                    <div className="mt-3">
-                      <a href={e.acquisition.href} className="inline-flex items-center gap-2.5 no-underline">
-                        <span className="mono">Acquired by</span>
-                        <Image src={e.acquisition.logo} alt={e.acquisition.name} width={121} height={25} />
+                  {e.standing && (
+                    <p className="serif mt-4 max-w-[44ch] text-[19px] leading-[1.4]">
+                      {e.standing.line}{" "}
+                      <a href={e.standing.href} className="whitespace-nowrap" target="_blank" rel="noreferrer">
+                        {e.standing.linkLabel}
                       </a>
-                      <p className="mt-2 text-sm text-[var(--mute)]">{e.acquisition.transition}</p>
-                    </div>
+                      .
+                    </p>
+                  )}
+                  {e.acquisition && (
+                    <a href={e.acquisition.href} className="mt-3 inline-flex items-center gap-2.5 no-underline">
+                      <span className="mono">Acquired by</span>
+                      <Image src={e.acquisition.logo} alt={e.acquisition.name} width={121} height={25} />
+                    </a>
                   )}
                   {e.roles.map((r) => (
                     <div key={r.title + r.start} className="mt-7">
@@ -113,6 +119,15 @@ export default function ExperiencePage() {
               Paper
             </a>
           </p>
+          <p className="mono mt-12">Certification</p>
+          {certifications.map((c) => (
+            <p key={c.href} className="mt-4 text-[15px] text-[var(--ink-2)]">
+              <a href={c.href} target="_blank" rel="noreferrer">
+                {c.name}
+              </a>
+              , {c.issuer}, {c.year}
+            </p>
+          ))}
         </section>
 
       </main>

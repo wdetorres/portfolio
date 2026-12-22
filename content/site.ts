@@ -11,8 +11,8 @@ export const site = {
   // The poster's picture: Wilson's own graded still, exported 2026-09-06 (source PNG kept outside the repo; this JPEG is the full 3840px wide at quality 90). `focus` is the object-position that keeps the subject clear of the title on tall crops.
   keyArt: { src: "/key-art/observation-deck.jpg", focus: "52% 38%" },
   about:
-    "I work directly with client teams to build harness and deploy AI agents to solve business problems",
-  // Aggregate figures from the resume. The 350,000 stays on the Mr. Bot card.
+    "I work directly with client teams to build and deploy AI agents that solve real business problems.",
+  // Aggregate figures from the resume, all from Thinking Machines; its /experience entry carries the attribution. The 350,000 stays on the Mr. Bot card.
   stats: [
     { value: "7+", label: "enterprise AI projects" },
     { value: "2,000+", label: "users in production" },
@@ -20,7 +20,7 @@ export const site = {
   ],
   links: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/wilsondetorres/" },
-    { label: "GitHub", href: "https://github.com/wilsonDT" },
+    { label: "GitHub", href: "https://github.com/wdetorres" },
     { label: "YouTube", href: "https://www.youtube.com/@wilson.detorres" },
   ],
   // The site's own credit in the end block, set like the camera credit on a film.

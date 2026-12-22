@@ -10,7 +10,8 @@ export type Employer = {
   logoMaxHeight?: number;
   logoTreat?: "white" | "invert"; // white: every opaque pixel to white; invert: solid multi-tone mark to light line-art
   location?: string;
-  acquisition?: { name: string; logo: string; href: string; transition: string };
+  standing?: { line: string; linkLabel: string; href: string }; // what the company is and why it counts; the link covers only what its page says
+  acquisition?: { name: string; logo: string; href: string };
   roles: Role[];
 };
 
@@ -30,7 +31,6 @@ export const employers: Employer[] = [
       name: "Ode with Anthropic",
       logo: "/logos/ode-with-anthropic.png",
       href: "https://www.ode.com/press/ode-with-anthropic-acquires-casper-studios",
-      transition: "Casper and Ode operate separately ahead of their planned January 2027 merger as Ode with Anthropic.",
     },
     roles: [
       {
@@ -38,7 +38,7 @@ export const employers: Employer[] = [
         start: "Oct 2026",
         end: "Present",
         bullets: [
-          { text: "I work directly with client teams to build harness and deploy AI agents to solve business problems" },
+          { text: "Building agent harnesses and deploying AI agents directly with client teams." },
         ],
       },
     ],
@@ -50,6 +50,11 @@ export const employers: Employer[] = [
     short: "Thinking Machines",
     logo: "/logos/thinking-machines.png",
     location: "Taguig City, PH",
+    standing: {
+      line: "An AI and data transformation company across Southeast Asia. OpenAI's first services partner in APAC, now an",
+      linkLabel: "Advanced Partner",
+      href: "https://openai.com/business/partners/thinking-machines-data-science/",
+    },
     roles: [
       {
         title: "Engineering Consultant, Machine Learning Engineer (Generative AI)",
@@ -57,27 +62,17 @@ export const employers: Employer[] = [
         start: "Jan 2025",
         end: "Nov 2026",
         bullets: [
+          { text: "Worked across 7+ enterprise AI projects, with 2,000+ users in production." },
+          { text: "Led delivery of Mr. Bot, a purchase-order assistant for NST Apparel. 350,000 automated workflow events.", href: nst },
+          { text: "Built the reusable AI training simulator behind OnePuhunan's Pocket Branch Manager.", href: onePuhunan },
           {
-            text: "Led delivery of Mr. Bot, a purchase-order assistant for NST Apparel that reads email threads, follows up with suppliers, pulls the documents, and flags only exceptions. 350,000 automated workflow events.",
-            href: nst,
+            text: "Owned the Azure infrastructure for an enterprise AI planning assistant, then took over the remaining app work. Coordinated deployment across three client IT teams.",
           },
           {
-            text: "Built the reusable AI training simulator behind OnePuhunan's Pocket Branch Manager: roleplay personas that push back, a feedback agent, and a knowledge assistant.",
-            href: onePuhunan,
+            text: "Directed an evaluation of four foundation models across six language pairs. Recommended prompts and a glossary over fine-tuning after analyzing 315 errors.",
           },
-          {
-            text: "Owned the Azure infrastructure for an enterprise AI planning assistant, then took over the remaining Next.js and Python application work. Coordinated deployment across three client IT teams and documented the infrastructure, release process, and database for handover.",
-          },
-          {
-            text: "Directed an evaluation of four foundation models across six language pairs. Analyzed 315 errors and a 681-sample LoRA experiment to recommend a lower-risk prompt-and-glossary architecture over fine-tuning.",
-          },
-          {
-            text: "Shipped production AI systems across automation, workforce training, voice, enterprise planning, and document intelligence. Validated them with real users and operational data: ₱1.8M in projected annual savings and a 54% cut in LLM token usage.",
-          },
-          {
-            text: "Translated ambiguous client requirements into scoped AI builds, architecture options, TCO estimates, phased delivery plans, and risk tradeoffs. Handled technical and cost discussions with client engineering and executive stakeholders.",
-          },
-          { text: "Helped build the company's AI SDLC framework and AI-native engineering workflows." },
+          { text: "Shipped voice agents and document intelligence to production. Cut LLM token usage by 54% on one system." },
+          { text: "Helped build the company's AI SDLC framework." },
         ],
       },
       { title: "Machine Learning Engineer, Generative AI", type: "Contract", start: "Oct 2024", end: "Jan 2025", bullets: [] },
@@ -141,6 +136,17 @@ export const employers: Employer[] = [
         ],
       },
     ],
+  },
+];
+
+// Current certifications only. The index and the experience page both read this list.
+export const certifications = [
+  {
+    // Expires 2027-12-21.
+    name: "Claude Certified Architect – Foundations",
+    issuer: "Anthropic",
+    year: "2026",
+    href: "https://www.credly.com/badges/854e9471-f3cc-4c21-89d7-eb540d31ba01",
   },
 ];
 

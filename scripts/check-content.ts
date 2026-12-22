@@ -1,7 +1,7 @@
 // Fails the build when content breaks a rule. Runs as `prebuild`.
 import { statSync } from "node:fs";
 import { afterHours } from "../content/after-hours";
-import { education, employers } from "../content/experience";
+import { certifications, education, employers } from "../content/experience";
 import { site } from "../content/site";
 import { stack, stackLine } from "../content/stack";
 import { featured, restOfWork } from "../content/work";
@@ -36,7 +36,7 @@ const card = statSync("app/og.jpg", { throwIfNoEntry: false });
 if (!card) fails.push("app/og.jpg: missing, run `npm run og`");
 else if (card.size > 300_000) fails.push(`app/og.jpg: ${card.size} bytes, over the 300KB preview ceiling`);
 
-walk({ featured, restOfWork, employers, education, afterHours, site, stack, stackLine }, "content");
+walk({ featured, restOfWork, employers, certifications, education, afterHours, site, stack, stackLine }, "content");
 
 for (const w of warns) console.warn("warn:", w);
 if (fails.length) {

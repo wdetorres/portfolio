@@ -17,7 +17,7 @@ export function Reel({ videos }: { videos: Video[] }) {
 
   return (
     <>
-      <Frame ratio="16/9" caption={`${v.year} · ${v.kit}`} subtitle={playing ? undefined : v.title} reveal>
+      <Frame ratio="16/9" subtitle={playing ? undefined : v.title} reveal>
         {playing ? (
           <iframe
             className="absolute inset-0 h-full w-full"

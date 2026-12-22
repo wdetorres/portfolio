@@ -28,7 +28,7 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
           const height = Math.min(h, e.logoMaxHeight ?? h);
           const width = file && fs.existsSync(file) ? widthAt(file, height) : 0;
           return (
-            <li key={e.slug} className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <li key={e.slug}>
               <a href={e.href} className="block no-underline opacity-80 transition-opacity hover:opacity-100">
                 {width ? (
                   <Image src={e.logo!} alt={e.name} width={width} height={height} className={e.logoTreat ? TREAT[e.logoTreat] : ""} />
@@ -38,11 +38,6 @@ export function LogoStrip({ h = 36, label = "Worked at", center = false, classNa
                   </span>
                 )}
               </a>
-              {e.acquisition && (
-                <a href={e.acquisition.href} className="block no-underline opacity-80 transition-opacity hover:opacity-100">
-                  <Image src={e.acquisition.logo} alt={e.acquisition.name} width={97} height={20} />
-                </a>
-              )}
             </li>
           );
         })}

@@ -6,7 +6,7 @@ import { SiteNav } from "@/components/SiteNav";
 import { Reel } from "@/components/Reel";
 import { WorkSheet } from "@/components/WorkSheet";
 import { afterHours } from "@/content/after-hours";
-import { education } from "@/content/experience";
+import { certifications, education } from "@/content/experience";
 import { site } from "@/content/site";
 import { stackLine } from "@/content/stack";
 import { featured, featuredEmployer, restOfWork } from "@/content/work";
@@ -55,6 +55,14 @@ export default function Page() {
               <p className="mt-2 max-w-[56ch] text-[15px] text-[var(--ink-2)]">
                 {education.degree}, {education.year}.
               </p>
+              {certifications.map((c) => (
+                <p key={c.href} className="mt-6 max-w-[56ch] text-[15px] text-[var(--ink-2)]">
+                  <a href={c.href} target="_blank" rel="noreferrer">
+                    {c.name}
+                  </a>
+                  , {c.issuer}, {c.year}.
+                </p>
+              ))}
             </div>
           </div>
         </Scene>

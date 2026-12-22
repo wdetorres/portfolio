@@ -269,7 +269,7 @@ html.js [data-reveal-frame].in .still {
 .poster-foot {
   grid-row: 3;
   align-self: end;
-  padding-top: 40px;
+  padding-top: 28px;
 }
 
 .title {
@@ -378,6 +378,11 @@ html.js [data-reveal-frame].in .still {
   font-size: clamp(14px, 1.2vw, 17.5px);
   letter-spacing: 0.28em;
   color: var(--ink);
+}
+
+/* The numbers are his career totals, so they stand clear of the current role */
+.billing .b-line {
+  margin-bottom: 1.1em;
 }
 
 .billing .b-fact {

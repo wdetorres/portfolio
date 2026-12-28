@@ -18,7 +18,26 @@ export type Employer = {
 const nst = "https://stories.thinkingmachin.es/nst-apparel-ai-purchase-order-automation/";
 const onePuhunan = "https://stories.thinkingmachin.es/onepuhunan-agentic-ai-training-microfinance/";
 
+const ode = { name: "Ode with Anthropic", logo: "/logos/ode-with-anthropic.png" };
+
 export const employers: Employer[] = [
+  {
+    ...ode,
+    slug: "ode-with-anthropic",
+    href: "https://www.ode.com/",
+    short: ode.name,
+    logoMaxHeight: 20,
+    roles: [
+      {
+        title: "AI Engineer",
+        start: "Jan 2027",
+        end: "Present",
+        bullets: [
+          { text: "Building and deploying AI agents with client teams." },
+        ],
+      },
+    ],
+  },
   {
     slug: "casper-studios",
     name: "Casper Studios",
@@ -28,17 +47,16 @@ export const employers: Employer[] = [
     logoMaxHeight: 20,
     logoTreat: "invert",
     acquisition: {
-      name: "Ode with Anthropic",
-      logo: "/logos/ode-with-anthropic.png",
+      ...ode,
       href: "https://www.ode.com/press/ode-with-anthropic-acquires-casper-studios",
     },
     roles: [
       {
         title: "AI Engineer",
         start: "Oct 2026",
-        end: "Present",
+        end: "Dec 2026",
         bullets: [
-          { text: "Building agent harnesses and deploying AI agents directly with client teams." },
+          { text: "Built agent harnesses for client deployments." },
         ],
       },
     ],

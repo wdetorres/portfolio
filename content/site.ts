@@ -1,7 +1,7 @@
 export const site = {
   name: "Wilson De Torres",
   role: "AI Engineer",
-  org: "Casper Studios",
+  org: "Ode with Anthropic",
   email: "detorres.wilson21@gmail.com",
   domain: "wilsondetorres.com",
   // The poster's title card: the stem holds, the tail rolls under it. The first tail is his LinkedIn line and the one the OG card and the heading's name carry.

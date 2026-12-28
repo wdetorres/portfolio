@@ -56,9 +56,8 @@ export const employers: Employer[] = [
         start: "Oct 2026",
         end: "Dec 2026",
         bullets: [
-          { text: "Built an AI pilot to automate manual checks on 30,000 work orders." },
-          { text: "Created an interactive analytics dashboard with Claude Artifacts." },
-          { text: "Built agent harnesses for client deployments." },
+          { text: "Designed and delivered an AI pilot for 30,000 work orders. Built the agent harness to check documents and route exceptions to human reviewers." },
+          { text: "Shipped a self-service dashboard in Claude Artifacts so teams could track AI adoption and compare skill usage." },
         ],
       },
     ],

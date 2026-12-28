@@ -9,7 +9,7 @@ import { openGraph } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Experience",
-  description: "AI engineering at Casper Studios and Thinking Machines, plus earlier roles at Fit Senpai, DLRC, and DOST-ASTI.",
+  description: "AI engineering at Ode with Anthropic, Casper Studios, and Thinking Machines, plus earlier roles at Fit Senpai, DLRC, and DOST-ASTI.",
   alternates: { canonical: "/experience" },
   openGraph: { ...openGraph, url: "/experience" },
 };

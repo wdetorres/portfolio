@@ -39,7 +39,11 @@ export default function ExperiencePage() {
               <div className="mt-6 grid grid-cols-[132px_1fr] gap-x-8 gap-y-3 max-sm:grid-cols-1">
                 <p className="mono mt-2">{to === from ? from : `${from} – ${to}`}</p>
                 <div>
-                  <h2 className="serif m-0 text-[28px] leading-tight">{e.name}</h2>
+                  <h2 className="serif m-0 text-[28px] leading-tight">
+                    <a href={e.href} target="_blank" rel="noreferrer">
+                      {e.name}
+                    </a>
+                  </h2>
                   {e.location && <p className="mono mt-1.5">{e.location}</p>}
                   {e.standing && (
                     <p className="serif mt-4 max-w-[44ch] text-[19px] leading-[1.4]">

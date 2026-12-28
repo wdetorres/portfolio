@@ -28,18 +28,35 @@ export const site = {
   sideProjectsLabel: "Side projects",
   sideProjects: [
     {
+      title: "Tayabas City in 3D",
+      line: "Fly over Tayabas, Quezon, or drive a tricycle past the basilica.",
+      image: "/projects/tayabas.webp",
+      alternate: "/projects/tayabas-map.webp",
+      href: "https://tayabas.wilsondetorres.com/",
+    },
+    {
+      title: "patalasan",
+      line: "Turn inside jokes into trivia. Teams answer on their phones.",
+      image: "/projects/patalasan-question.png",
+      alternate: "/projects/patalasan-answers.png",
+      href: "https://patalasan.wilsondetorres.com/",
+    },
+    {
       title: "Brain Companion",
-      line: "Save a decision in Claude and recall it in Codex. Both share a second brain built on Markdown notes you can open in Obsidian.",
+      line: "My AI agents share one set of Obsidian notes.",
+      image: "/projects/brain-companion.png",
       href: "https://brain.wilsondetorres.com/",
     },
     {
       title: "Resume Roaster PH",
-      line: "Paste your resume. It gets roasted with zero mercy. For Filipinos, by Filipinos.",
+      line: "Paste your resume. Get roasted with zero mercy.",
+      image: "/projects/resume-roaster.png",
       href: "https://resume-roaster-ph.vercel.app",
     },
     {
       title: "Rice leaf detection",
-      line: "Transformer architectures and inference efficiency for rice disease classification. BS Computer Science thesis, UP Diliman.",
+      line: "My UP Diliman thesis on classifying rice diseases.",
+      image: "/projects/rice-health.png",
       href: "https://rice-leaf-detection.vercel.app",
     },
   ],

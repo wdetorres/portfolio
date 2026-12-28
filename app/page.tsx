@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CopyEmail } from "@/components/CopyEmail";
 import { Poster } from "@/components/Poster";
 import { Scene } from "@/components/Scene";
+import { SideProjects } from "@/components/SideProjects";
 import { SiteNav } from "@/components/SiteNav";
 import { Reel } from "@/components/Reel";
 import { WorkSheet } from "@/components/WorkSheet";
@@ -45,7 +46,7 @@ export default function Page() {
         >
           <div className="col mt-8">
             <p className="max-w-[62ch] text-[15.5px] leading-[1.6] text-[var(--ink-2)]">{site.about}</p>
-            {/* The degree, out of the paragraph and in the side-project card's shape so it is seen. The university is written in full for readers outside the Philippines. */}
+            {/* The university is written in full for readers outside the Philippines. */}
             <div className="mt-10">
               <h3 className="serif m-0 text-[24px] leading-tight">
                 <a href={education.href} target="_blank" rel="noreferrer">
@@ -79,17 +80,7 @@ export default function Page() {
         </Scene>
 
         <Scene id="side-projects" title={site.sideProjectsLabel} right="Live">
-          <div className="col mt-8 divide-y divide-[var(--line)]">
-            {site.sideProjects.map((p) => (
-              <article key={p.title} className="py-7">
-                <a href={p.href} className="block no-underline" target="_blank" rel="noreferrer">
-                  <h3 className="serif m-0 text-[24px] leading-tight">{p.title}</h3>
-                  <p className="mt-2 max-w-[56ch] text-[15px] text-[var(--ink-2)]">{p.line}</p>
-                  <span className="mono mt-2.5 inline-block normal-case">{new URL(p.href).host}</span>
-                </a>
-              </article>
-            ))}
-          </div>
+          <SideProjects />
         </Scene>
 
         <Scene

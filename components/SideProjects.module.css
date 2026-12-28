@@ -1,0 +1,103 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 44px 24px;
+  width: min(960px, 96%);
+  margin: 40px auto 0;
+}
+
+.gallery article {
+  grid-column: span 2;
+}
+
+.gallery article:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.project {
+  display: grid;
+  gap: 16px;
+  text-decoration: none;
+}
+
+.frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: var(--panel);
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
+}
+
+.frame img {
+  object-fit: cover;
+}
+
+.alternate {
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+}
+
+.project h3 {
+  font-size: 24px;
+  line-height: 1.15;
+  text-decoration: underline;
+  text-decoration-color: var(--line-2);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: text-decoration-color 0.2s;
+}
+
+.gallery article:nth-child(-n + 2) h3 {
+  font-size: 28px;
+}
+
+.project p {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.project:focus-visible h3 {
+  text-decoration-color: currentColor;
+}
+
+.project:focus-visible .alternate {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .project:hover h3 {
+    text-decoration-color: currentColor;
+  }
+
+  .project:hover .alternate {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 720px) {
+  .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: min(620px, 86%);
+    margin-top: 32px;
+  }
+
+  .gallery article:nth-child(n + 3) .project {
+    grid-template-columns: 34% 1fr;
+    align-items: center;
+  }
+
+  .gallery article:nth-child(n + 3) h3 {
+    font-size: 21px;
+  }
+
+  .gallery article:nth-child(n + 3) p {
+    margin-top: 5px;
+    font-size: 14px;
+  }
+}

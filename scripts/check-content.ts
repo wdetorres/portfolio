@@ -24,6 +24,11 @@ for (const w of featured) {
   if (!w.figure.value || !w.figure.label) fails.push(`${p}: figure incomplete`);
 }
 if (site.heroTail.length !== 3) fails.push("site.heroTail: the title card's roll is keyed to three tails in globals.css");
+for (const project of site.sideProjects) {
+  for (const src of [project.image, project.alternate]) {
+    if (src && !statSync(`public${src}`, { throwIfNoEntry: false })?.isFile()) fails.push(`${project.title}: missing ${src}`);
+  }
+}
 if (!stackLine.length) fails.push("stackLine: the index needs at least one name");
 for (const r of stack) if (!r.label || !r.names.length || !r.receipt) fails.push(`stack/${r.label}: row incomplete, every row needs names and a receipt`);
 for (const e of employers) {

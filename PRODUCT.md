@@ -77,7 +77,7 @@ It exists to prove his AI work is production-grade: deployed, used by real peopl
 - Public stories: https://stories.thinkingmachin.es/nst-apparel-ai-purchase-order-automation/ and https://stories.thinkingmachin.es/onepuhunan-agentic-ai-training-microfinance/ (client quotes there may be cited with attribution).
 - The first two side projects have larger stills. Hover or keyboard focus shows the alternate view. Keep the gallery in `public/projects/` and update the captions in `content/site.ts`. The patalasan stills show its TV view during a local game using the public demo’s question and team answers. Other screenshots include Brain Companion’s sample graph and the rice classifier in Chromium’s automatic dark mode.
 - Live side projects
-  - [Tayabas City in 3D](https://tayabas.wilsondetorres.com/)
+  - [Tayabas City in 3D](https://tayabas.app)
   - [patalasan](https://patalasan.wilsondetorres.com/)
   - [Brain Companion](https://brain.wilsondetorres.com/)
   - [Resume Roaster PH](https://resume-roaster-ph.vercel.app)

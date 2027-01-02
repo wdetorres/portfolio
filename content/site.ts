@@ -32,7 +32,7 @@ export const site = {
       line: "Fly over Tayabas, Quezon, or drive a tricycle past the basilica.",
       image: "/projects/tayabas.webp",
       alternate: "/projects/tayabas-map.webp",
-      href: "https://tayabas.wilsondetorres.com/",
+      href: "https://tayabas.app",
     },
     {
       title: "patalasan",
